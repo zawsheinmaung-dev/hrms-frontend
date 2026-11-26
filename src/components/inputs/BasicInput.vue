@@ -5,8 +5,14 @@ defineOptions({
 
 defineProps({
   label: String,
-  placeholder:String,
-  modelValue: String,
+  placeholder:{
+    type:String,
+    default:'Enter'
+  },
+  modelValue:{
+    type:[String,Number],
+    default:'String'
+  },
   type:{
     type:String,
     default:'text'

@@ -12,10 +12,22 @@ import Create from '@/views/employees/Create.vue'
 import Edit from '@/views/employees/Edit.vue'
 import Index from '@/views/employees/Index.vue'
 import View from '@/views/employees/View.vue'
+import HolidayCreate from '@/views/Holiday/Create.vue'
+import HolidayEdit from '@/views/Holiday/Edit.vue'
+import HolidayIndex from '@/views/Holiday/Index.vue'
+import HolidayView from '@/views/Holiday/View.vue'
 import PositionCreate from '@/views/Position/Create.vue'
 import PositionEdit from '@/views/Position/Edit.vue'
 import PositionIndex from '@/views/Position/Index.vue'
 import PositionView from '@/views/Position/View.vue'
+import ShiftCreate from '@/views/Shift/Create.vue'
+import ShiftEdit from '@/views/Shift/Edit.vue'
+import ShiftIndex from '@/views/Shift/Index.vue'
+import ShiftView from '@/views/Shift/View.vue'
+import ShiftAssignCreate from '@/views/ShiftAssign/Create.vue'
+import ShiftAssignEdit from '@/views/ShiftAssign/Edit.vue'
+import ShiftAssignIndex from '@/views/ShiftAssign/Index.vue'
+import ShiftAssignView from '@/views/ShiftAssign/View.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
@@ -42,6 +54,18 @@ const router = createRouter({
         { path: 'positions/create', component: PositionCreate, name: 'PositionCreate',props: true,},
         { path: 'positions/:id/view', component: PositionView, name: 'PositionView',props: true,},
         { path: 'positions/:id/edit', component: PositionEdit, name: 'PositionEdit',props: true,},
+        { path: 'shifts', component: ShiftIndex, name: 'ShiftIndex',props: true,},
+        { path: 'shifts/create', component: ShiftCreate, name: 'ShiftCreate',props: true,},
+        { path: 'shifts/:id/view', component: ShiftView, name: 'ShiftView',props: true,},
+        { path: 'shifts/:id/edit', component: ShiftEdit, name: 'ShiftEdit',props: true,},
+        { path: 'shiftassignment', component: ShiftAssignIndex, name: 'ShiftAssignIndex',props: true,},
+        { path: 'shiftassignment/create', component: ShiftAssignCreate, name: 'ShiftAssignCreate',props: true,},
+        { path: 'shiftassignment/:id/view', component: ShiftAssignView, name: 'ShiftAssignView',props: true,},
+        { path: 'shiftassignment/:id/edit', component: ShiftAssignEdit, name: 'ShiftAssignEdit',props: true,},
+        { path: 'holidays', component: HolidayIndex, name: 'HolidayIndex',props: true,},
+        { path: 'holidays/create', component: HolidayCreate, name: 'HolidayCreate',props: true,},
+        { path: 'holidays/:id/view', component: HolidayView, name: 'HolidayView',props: true,},
+        { path: 'holidays/:id/edit', component: HolidayEdit, name: 'HolidayEdit',props: true,},
       ],
     },
   ],
