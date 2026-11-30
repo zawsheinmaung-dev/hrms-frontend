@@ -12,8 +12,8 @@ export const getAuthState = defineStore('auth', {
     async login(user) {
       try {
         await axios.get('http://localhost:8000/sanctum/csrf-cookie')
-        await api.post('login', user)
-        return await this.getUser()
+        const response=await api.post('login', user)
+        this.user=response.data.user
       } catch (error) {
         this.errors = error.response.errors
       }
@@ -31,5 +31,10 @@ export const getAuthState = defineStore('auth', {
         this.loading=false
       }
     },
+    async logout()
+    {
+      await api.get('/logout');
+      this.user=null
+    }
   },
 })

@@ -1,6 +1,7 @@
 <script setup>
 import BaseButton from '@/components/button/BaseButton.vue';
 import BasicInput from '@/components/inputs/BasicInput.vue';
+import router from '@/router';
 import { getAuthState } from '@/stores/Auth';
 import { reactive } from 'vue';
 
@@ -13,9 +14,16 @@ const loginForm=reactive({
     password:''
 })
 const getLogin=getAuthState()
-function login()
+
+async function login()
 {
-    getLogin.login(loginForm)
+    await getLogin.login(loginForm)
+    if(getLogin.user)
+{
+    router.push({
+        name:'Dashboard'
+    })
+}
 }
 </script>
 <template>

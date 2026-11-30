@@ -1,7 +1,19 @@
 <script setup>
+import { getAuthState } from '@/stores/Auth';
+import BaseButton from '../button/BaseButton.vue';
+import router from '@/router';
+
 defineOptions({
   name: 'Menu',
 })
+const getAut=getAuthState()
+async function logout()
+{
+  await getAut.logout()
+  router.push({
+    name:'Login'
+  })
+}
 </script>
 
 <template>
@@ -11,7 +23,7 @@ defineOptions({
   </div>
 
   <div class="md:text-right">
-    Profile
+    <BaseButton button-color="danger" @click="logout">Logout</BaseButton>
   </div>
 </div>
 </template>

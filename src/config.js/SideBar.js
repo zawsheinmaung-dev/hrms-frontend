@@ -12,6 +12,8 @@ export const sideBarMenus = [
   { name: 'LeaveType', path: '/leavetypes', icon: '🏢' },
   { name: 'LeaveBalance', path: '/leavebalances', icon: '🏢' },
   { name: 'LeaveRequest', path: '/leaverequests', icon: '🏢' },
+  { name: 'SalaryStructure', path: '/salarystructures', icon: '🏢' },
+  { name: 'StructureItem', path: '/salarytiems', icon: '🏢' },
   //   { name: 'Attendance', path: '', icon: '🕒' },
   //   { name: 'Leave Requests', path: '', icon: '📅' },
   //   { name: 'Payroll', path: '', icon: '💰' },

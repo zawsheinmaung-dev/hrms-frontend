@@ -44,6 +44,14 @@ import { createRouter, createWebHistory } from 'vue-router'
 import LeaverequestIndex from '@/views/Leaverequest/Index.vue'
 import LeaverequestView from '@/views/Leaverequest/View.vue'
 import LeaverequestEdit from '@/views/Leaverequest/Edit.vue'
+import StructureIndex from '@/views/Salary/Structure/Index.vue'
+import StructureCreate from '@/views/Salary/Structure/Create.vue'
+import StructureEdit from '@/views/Salary/Structure/Edit.vue'
+import StructureView from '@/views/Salary/Structure/View.vue'
+import ItemIndex from '@/views/Salary/Item/Index.vue'
+import ItemCreate from '@/views/Salary/Item/Create.vue'
+import ItemView from '@/views/Salary/Item/View.vue'
+import ItemEdit from '@/views/Salary/Item/Edit.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -187,6 +195,54 @@ const router = createRouter({
           path: 'leaverequests/:id/edit',
           component: LeaverequestEdit,
           name: 'LeaverequestEdit',
+          props: true,
+        },
+        {
+          path: 'salarystructures',
+          component: StructureIndex,
+          name: 'StructureIndex',
+          props: true,
+        },
+        {
+          path: 'salarystructures/create',
+          component: StructureCreate,
+          name: 'StructureCreate',
+          props: true,
+        },
+        {
+          path: 'salarystructures/:id/view',
+          component: StructureView,
+          name: 'StructureView',
+          props: true,
+        },
+        {
+          path: 'salarystructures/:id/edit',
+          component: StructureEdit,
+          name: 'StructureEdit',
+          props: true,
+        },
+        {
+          path: 'salarytiems',
+          component: ItemIndex,
+          name: 'ItemIndex',
+          props: true,
+        },
+        {
+          path: 'salarytiems/create',
+          component: ItemCreate,
+          name: 'ItemCreate',
+          props: true,
+        },
+        {
+          path: 'salarytiems/:id/view',
+          component: ItemView,
+          name: 'ItemView',
+          props: true,
+        },
+        {
+          path: 'salarytiems/:id/edit',
+          component: ItemEdit,
+          name: 'ItemEdit',
           props: true,
         },
       ],
